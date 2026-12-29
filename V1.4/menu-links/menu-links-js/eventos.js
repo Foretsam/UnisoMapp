@@ -7,7 +7,6 @@ btn_verNoMapaIA = document.getElementById("verNoMapaIA").onclick = () => {
     localStorage.setItem("verNoMapaLng", '-47.39876188973549');
     window.location.assign("../index.html");
 };
-//pinto
 //END
 
 var swiper = new Swiper(".eventos-slide-content", {

@@ -1,6 +1,6 @@
 filterCards("all");
 function setCoordLocalStorage(lat, lng) {
-    console.log("merda de linguagem lixo do kacete");
+    console.log("Temp");
     let latstr = lat.toString();
     let lngstr = lng.toString();
 
